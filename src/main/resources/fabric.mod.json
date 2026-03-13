@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "apemod",
+  "version": "${version}",
+  "name": "Ape Mod",
+  "description": "Adds a climbable, jumping ape entity to Minecraft",
+  "authors": ["Northern"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/apemod/textures/entity/ape.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.northern.apemod.ApeMod"],
+    "client": ["com.northern.apemod.ApeModClient"]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "geckolib": "*"
+  }
+}
